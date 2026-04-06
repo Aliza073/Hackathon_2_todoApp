@@ -31,7 +31,11 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **Spec-Driven Development**: Is there an approved spec, and are tasks defined following Constitution → Specs → Plan → Tasks → Implement?
+- [ ] **Agent Behavior**: Does this plan align with the "no manual coding by humans," "no feature invention," and "no deviation from approved specifications" rules?
+- [ ] **Phase Governance**: Does this plan respect strict phase scoping, preventing future-phase features from leaking into earlier phases? Is architectural evolution aligned with updated specs and plans?
+- [ ] **Technology Constraints**: Does this plan adhere to the defined technology stack for the CURRENT phase? Does it strictly avoid technologies reserved for future phases (e.g., no Auth/Web/DB in Phase I; no AI/Agents until Phase III)?
+- [ ] **Quality Principles**: Does this plan reflect clean architecture, stateless services (where required), clear separation of concerns, and cloud-native readiness?
 
 ## Project Structure
 
